@@ -1,0 +1,30 @@
+@media (max-width: 768px) {
+
+  .top-bar {
+    display: none;
+  }
+
+  .main-header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .features {
+    overflow-x: auto;
+    gap: 16px;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .collection-grid,
+  .gift-cards {
+    grid-template-columns: 1fr;
+  }
+
+}
